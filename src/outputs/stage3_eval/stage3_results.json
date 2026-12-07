@@ -1,0 +1,89 @@
+{
+  "evaluation_config": {
+    "alpha": 0.7,
+    "num_negatives": 99,
+    "test_users_evaluated": 5000,
+    "ks": [
+      5,
+      10,
+      20
+    ]
+  },
+  "ranking_results": [
+    {
+      "model": "Popularity",
+      "test_users": 5000,
+      "HR@5": 0.8544,
+      "NDCG@5": 0.6809123605346815,
+      "HR@10": 0.9574,
+      "NDCG@10": 0.7145881690762775,
+      "HR@20": 0.993,
+      "NDCG@20": 0.7237551414133923,
+      "MRR": 0.6399962007285777
+    },
+    {
+      "model": "Category_Match",
+      "test_users": 5000,
+      "HR@5": 1.0,
+      "NDCG@5": 0.9888291722528761,
+      "HR@10": 1.0,
+      "NDCG@10": 0.9888291722528761,
+      "HR@20": 1.0,
+      "NDCG@20": 0.9888291722528761,
+      "MRR": 0.9849066666666666
+    },
+    {
+      "model": "Metadata_Embedding_Only",
+      "test_users": 5000,
+      "HR@5": 0.6056,
+      "NDCG@5": 0.46016588278742265,
+      "HR@10": 0.7482,
+      "NDCG@10": 0.5062573942682431,
+      "HR@20": 0.8584,
+      "NDCG@20": 0.5342406916624818,
+      "MRR": 0.4427212781503842
+    },
+    {
+      "model": "ReviewEnriched_Embedding_Only (alpha=1.0)",
+      "test_users": 5000,
+      "HR@5": 0.779,
+      "NDCG@5": 0.6413538282570659,
+      "HR@10": 0.8666,
+      "NDCG@10": 0.6699590973506604,
+      "HR@20": 0.9358,
+      "NDCG@20": 0.687569795151463,
+      "MRR": 0.6142164418764466
+    },
+    {
+      "model": "Cluster_PMI_Only (alpha=0.0)",
+      "test_users": 5000,
+      "HR@5": 0.3762,
+      "NDCG@5": 0.2826773916040076,
+      "HR@10": 0.6854,
+      "NDCG@10": 0.38084425356885643,
+      "HR@20": 0.8344,
+      "NDCG@20": 0.4203950235229726,
+      "MRR": 0.3077592239673526
+    },
+    {
+      "model": "Proposed_Cluster_Aligned (alpha=0.7)",
+      "test_users": 5000,
+      "HR@5": 0.7766,
+      "NDCG@5": 0.6369026854671525,
+      "HR@10": 0.866,
+      "NDCG@10": 0.6661656596488809,
+      "HR@20": 0.9178,
+      "NDCG@20": 0.6795504181701097,
+      "MRR": 0.6083254351305701
+    }
+  ],
+  "explanation_quality": {
+    "explanation_aspect_coverage": 0.9842,
+    "aspect_faithfulness_precision": 0.893111156269051
+  },
+  "visualizations": [
+    "stage3_ranking_comparison.png",
+    "stage3_ranking_metrics_heatmap.png",
+    "stage3_explanation_quality.png"
+  ]
+}

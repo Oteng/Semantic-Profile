@@ -1,0 +1,99 @@
+{
+  "stage1_cross_profile_mapping_Bmeta": {
+    "association_metrics": {
+      "positive_interactions_evaluated": 88297,
+      "active_customer_clusters": 22,
+      "active_business_clusters": 20,
+      "chi2_statistic": 265225.9073806018,
+      "chi2_p_value": 0.0,
+      "degrees_of_freedom": 399,
+      "cramers_v": 0.39761082297787337,
+      "mean_positive_pmi": 2.0354037724158673,
+      "max_pmi": 7.166926070063785
+    },
+    "confounder_controlled_logit": {
+      "observations": 99936,
+      "pseudo_r2": 0.0571401826572675,
+      "pmi_coef_beta1": 0.11827494731057403,
+      "pmi_std_err": 0.007314162903746876,
+      "pmi_z_stat": 16.170674466381453,
+      "pmi_p_value": 8.120445881022227e-59,
+      "pmi_odds_ratio": 1.1255535367453906,
+      "popularity_coef": -0.006616846902488085,
+      "user_activity_coef": -0.04419996242967422,
+      "distance_coef": 0.12863735231412723
+    }
+  },
+  "stage2_review_enriched_clustering": {
+    "structural_shift": {
+      "co_clustered_businesses": 936,
+      "adjusted_rand_index": 0.24996041772293243,
+      "normalized_mutual_info": 0.5194531912790201,
+      "cluster_reassignment_rate": 0.9209401709401709,
+      "mean_distinct_categories_per_cluster_meta": 26.3,
+      "mean_distinct_categories_per_cluster_rev": 41.083333333333336
+    },
+    "internal_coherence": {
+      "customer_clusters": {
+        "total_entities": 92761,
+        "clustered_entities": 90241,
+        "noise_entities": 2520,
+        "coverage_ratio": 0.9728334105928138,
+        "num_clusters": 22,
+        "mean_semantic_coherence": 0.8763442787406142,
+        "mean_membership_probability": 0.9784443363441119
+      },
+      "business_meta_clusters": {
+        "total_entities": 1224,
+        "clustered_entities": 1050,
+        "noise_entities": 174,
+        "coverage_ratio": 0.8578431372549019,
+        "num_clusters": 20,
+        "mean_semantic_coherence": 0.9594659747396197,
+        "mean_membership_probability": 0.8845997554857142
+      },
+      "business_review_clusters": {
+        "total_entities": 1224,
+        "clustered_entities": 1039,
+        "noise_entities": 185,
+        "coverage_ratio": 0.8488562091503268,
+        "num_clusters": 12,
+        "mean_semantic_coherence": 0.9595385262091878,
+        "mean_membership_probability": 0.9307267184793069
+      }
+    },
+    "alignment_gain_Brev": {
+      "association_metrics": {
+        "positive_interactions_evaluated": 85292,
+        "active_customer_clusters": 20,
+        "active_business_clusters": 12,
+        "chi2_statistic": 230275.2836957815,
+        "chi2_p_value": 0.0,
+        "degrees_of_freedom": 209,
+        "cramers_v": 0.4954195851472477,
+        "mean_positive_pmi": 1.8601685106320545,
+        "max_pmi": 6.136211996028658
+      },
+      "cramers_v_delta": 0.09780876216937434,
+      "mean_positive_pmi_delta": -0.17523526178381288,
+      "confounder_controlled_logit": {
+        "observations": 96554,
+        "pseudo_r2": 0.061202612674512435,
+        "pmi_coef_beta1": 0.14879316405614165,
+        "pmi_std_err": 0.007474077298180876,
+        "pmi_z_stat": 19.90789740592549,
+        "pmi_p_value": 3.4760037863498015e-88,
+        "pmi_odds_ratio": 1.160432945141578,
+        "popularity_coef": -0.01763263854298537,
+        "user_activity_coef": -0.03148116747299827,
+        "distance_coef": 0.1396617393982717
+      }
+    }
+  },
+  "visualizations": [
+    "stage1_stage2_pmi_heatmaps.png",
+    "business_cluster_reallocation_heatmap.png",
+    "stage1_stage2_association_metrics.png",
+    "cluster_coherence_coverage_comparison.png"
+  ]
+}

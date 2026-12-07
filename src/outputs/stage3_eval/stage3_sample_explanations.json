@@ -1,0 +1,594 @@
+[
+  {
+    "user_id": "1.1165610186116112e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89c25b2b7dc67783:0x52d6eb0abfdf5071",
+    "recommended_business_name": "Foodland Minimarket Inc",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.7239232976741061,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Convenience and access",
+      "Customer service",
+      "Price and value",
+      "Selection and availability",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Foodland Minimarket Inc (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.0303889419133069e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b79c17e256ed:0xf69961681dfb8a5d",
+    "recommended_business_name": "S. Dillon Ripley Center",
+    "business_cluster_rev": 5,
+    "proposed_score": 0.7455466966024586,
+    "cited_aspects": [
+      "Customer service"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended S. Dillon Ripley Center (Cluster B'_5: Park (3); Corporate office (3); Escape room center (2)) because patrons in your preference group (Cluster C_16) prioritize customer service, and this venue group is recognized for Wheelchair-accessible entrance (27); Wheelchair accessible entrance (20); Good for kids (17); Restaurant (4)."
+  },
+  {
+    "user_id": "1.0484591628897683e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b72eb85ab4a9:0x118463203befa240",
+    "recommended_business_name": "mezeh mediterranean grill (crystal city)",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.7553280909365878,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended mezeh mediterranean grill (crystal city) (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.1370327039865496e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b81da14538a7:0xddf8ddf331c23057",
+    "recommended_business_name": "DCity Smokehouse",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.7532666642970309,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended DCity Smokehouse (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.005846582692673e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b78e4f5f6873:0x75cc04db1e11f711",
+    "recommended_business_name": "Capital One Arena",
+    "business_cluster_rev": 5,
+    "proposed_score": 0.7578113059393117,
+    "cited_aspects": [
+      "Customer service"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Capital One Arena (Cluster B'_5: Park (3); Corporate office (3); Escape room center (2)) because patrons in your preference group (Cluster C_16) prioritize customer service, and this venue group is recognized for Wheelchair-accessible entrance (27); Wheelchair accessible entrance (20); Good for kids (17); Restaurant (4)."
+  },
+  {
+    "user_id": "1.174590662174943e+20",
+    "user_cluster": 9,
+    "recommended_business_id": "0x883b31268ad109df:0xcd057d40a34be8db",
+    "recommended_business_name": "ANIMAL AUNT PET SITTING SVC",
+    "business_cluster_rev": 0,
+    "proposed_score": 0.9234930670563775,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Wait time and speed"
+    ],
+    "verified_venue_aspects": [
+      "Communication"
+    ],
+    "explanation": "Recommended ANIMAL AUNT PET SITTING SVC (Cluster B'_0: Dog breeder (10); Pet groomer (7); Pet supply store (6)) because patrons in your preference group (Cluster C_9) prioritize food and taste, customer service, wait time and speed, and this venue group is recognized for Identifies as women-led (6); Debit cards (5); Credit cards (4); Appointment required (2)."
+  },
+  {
+    "user_id": "1.0005927459235193e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b7bc4c549b49:0x235ff1d167c8d338",
+    "recommended_business_name": "Lafayette Square",
+    "business_cluster_rev": 5,
+    "proposed_score": 0.7479987124792287,
+    "cited_aspects": [
+      "Customer service"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Lafayette Square (Cluster B'_5: Park (3); Corporate office (3); Escape room center (2)) because patrons in your preference group (Cluster C_16) prioritize customer service, and this venue group is recognized for Wheelchair-accessible entrance (27); Wheelchair accessible entrance (20); Good for kids (17); Restaurant (4)."
+  },
+  {
+    "user_id": "1.169694644317007e+20",
+    "user_cluster": 9,
+    "recommended_business_id": "0x80c2978f4d213e43:0xf518b95e28cc1ac8",
+    "recommended_business_name": "Ultimate Pet Nutrition",
+    "business_cluster_rev": 0,
+    "proposed_score": 0.936575690538128,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Wait time and speed"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Ultimate Pet Nutrition (Cluster B'_0: Dog breeder (10); Pet groomer (7); Pet supply store (6)) because patrons in your preference group (Cluster C_9) prioritize food and taste, customer service, wait time and speed, and this venue group is recognized for Identifies as women-led (6); Debit cards (5); Credit cards (4); Appointment required (2)."
+  },
+  {
+    "user_id": "1.1477799535053929e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b83181cbc00b:0x9c72ef18bc725616",
+    "recommended_business_name": "Boxcar Tavern",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.7639062722033725,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Boxcar Tavern (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.0469506644544887e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b81da14538a7:0xddf8ddf331c23057",
+    "recommended_business_name": "DCity Smokehouse",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.763173433095859,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended DCity Smokehouse (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.1518096777008364e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b774c667c593:0xa7f8d48da5c2286f",
+    "recommended_business_name": "Constitution Gardens",
+    "business_cluster_rev": 5,
+    "proposed_score": 0.7379144410482594,
+    "cited_aspects": [
+      "Customer service"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Constitution Gardens (Cluster B'_5: Park (3); Corporate office (3); Escape room center (2)) because patrons in your preference group (Cluster C_16) prioritize customer service, and this venue group is recognized for Wheelchair-accessible entrance (27); Wheelchair accessible entrance (20); Good for kids (17); Restaurant (4)."
+  },
+  {
+    "user_id": "1.1791019399209058e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b64c4344f1a9:0x6e2bf4be651f8725",
+    "recommended_business_name": "Farmers Fishers Bakers",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.7578033526248202,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Farmers Fishers Bakers (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.1551204073363127e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b7d98591ac67:0x9c0a2be9145e0e2e",
+    "recommended_business_name": "Southern Hospitality",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.7708201725787387,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Southern Hospitality (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.0860234163687639e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b72f42627f3b:0xc1ec7cac46f511a4",
+    "recommended_business_name": "Noodles and Company",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.7634260375804172,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Selection and availability",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Noodles and Company (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.1790639390311947e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b7970421356f:0x399bdb7c26c7894a",
+    "recommended_business_name": "District Taco",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.7587509472674594,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended District Taco (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.078184352913964e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b771e0906287:0x1049d1c9c95c2eb6",
+    "recommended_business_name": "Lincoln Memorial",
+    "business_cluster_rev": 5,
+    "proposed_score": 0.7516420463911244,
+    "cited_aspects": [
+      "Customer service"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Lincoln Memorial (Cluster B'_5: Park (3); Corporate office (3); Escape room center (2)) because patrons in your preference group (Cluster C_16) prioritize customer service, and this venue group is recognized for Wheelchair-accessible entrance (27); Wheelchair accessible entrance (20); Good for kids (17); Restaurant (4)."
+  },
+  {
+    "user_id": "1.086575192004392e+20",
+    "user_cluster": 20,
+    "recommended_business_id": "0x88c291353573cc0f:0x6d7896f083d55ca5",
+    "recommended_business_name": "Cloud Alchemy",
+    "business_cluster_rev": 11,
+    "proposed_score": 0.813015962222692,
+    "cited_aspects": [
+      "Customer service",
+      "Wait time and speed"
+    ],
+    "verified_venue_aspects": [
+      "Convenience and access",
+      "Food and taste",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Cloud Alchemy (Cluster B'_11: Clothing store (18); Health and beauty shop (9); Manufacturer (6)) because patrons in your preference group (Cluster C_20) prioritize customer service, wait time and speed, and this venue group is recognized for Debit cards (66); Credit cards (61); Identifies as women-led (46); Delivery (38)."
+  },
+  {
+    "user_id": "1.1346399391336735e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b81841aabe75:0x2080f3527a8c1f3a",
+    "recommended_business_name": "Swampoodle Dog Park & Playground",
+    "business_cluster_rev": 5,
+    "proposed_score": 0.7591100315443227,
+    "cited_aspects": [
+      "Customer service"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Selection and availability"
+    ],
+    "explanation": "Recommended Swampoodle Dog Park & Playground (Cluster B'_5: Park (3); Corporate office (3); Escape room center (2)) because patrons in your preference group (Cluster C_16) prioritize customer service, and this venue group is recognized for Wheelchair-accessible entrance (27); Wheelchair accessible entrance (20); Good for kids (17); Restaurant (4)."
+  },
+  {
+    "user_id": "1.0005070579628473e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b78e4f5f6873:0x75cc04db1e11f711",
+    "recommended_business_name": "Capital One Arena",
+    "business_cluster_rev": 5,
+    "proposed_score": 0.7349424938551137,
+    "cited_aspects": [
+      "Customer service"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Capital One Arena (Cluster B'_5: Park (3); Corporate office (3); Escape room center (2)) because patrons in your preference group (Cluster C_16) prioritize customer service, and this venue group is recognized for Wheelchair-accessible entrance (27); Wheelchair accessible entrance (20); Good for kids (17); Restaurant (4)."
+  },
+  {
+    "user_id": "1.1377134196835985e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b731402fe095:0x4168af016d076bad",
+    "recommended_business_name": "Ronald Reagan Washington National Airport",
+    "business_cluster_rev": 5,
+    "proposed_score": 0.7636188845030019,
+    "cited_aspects": [
+      "Customer service"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Ronald Reagan Washington National Airport (Cluster B'_5: Park (3); Corporate office (3); Escape room center (2)) because patrons in your preference group (Cluster C_16) prioritize customer service, and this venue group is recognized for Wheelchair-accessible entrance (27); Wheelchair accessible entrance (20); Good for kids (17); Restaurant (4)."
+  },
+  {
+    "user_id": "1.0061782817534976e+20",
+    "user_cluster": 1,
+    "recommended_business_id": "0x80d9491b1822392f:0xa79954ea26b6ff3",
+    "recommended_business_name": "Disney Store",
+    "business_cluster_rev": 11,
+    "proposed_score": 0.7665487965664444,
+    "cited_aspects": [
+      "Customer service",
+      "Wait time and speed"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Convenience and access",
+      "Customer service",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Disney Store (Cluster B'_11: Clothing store (18); Health and beauty shop (9); Manufacturer (6)) because patrons in your preference group (Cluster C_1) prioritize customer service, wait time and speed, and this venue group is recognized for Debit cards (66); Credit cards (61); Identifies as women-led (46); Delivery (38)."
+  },
+  {
+    "user_id": "1.050454275463693e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b7901d0b937b:0xfcd2c5fe2391f4da",
+    "recommended_business_name": "Hill Country Barbecue Market",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.7553109844035373,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Hill Country Barbecue Market (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.0829200746456572e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b79462cb323f:0x19c917025035925e",
+    "recommended_business_name": "WILD DAYS",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.742123754770206,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended WILD DAYS (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.0015854407268506e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b9d1bc3a3c47:0xfc92fb54326ba8d9",
+    "recommended_business_name": "Bluejacket",
+    "business_cluster_rev": 1,
+    "proposed_score": 0.754360767156528,
+    "cited_aspects": [
+      "Food and taste",
+      "Customer service",
+      "Price and value"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Bluejacket (Cluster B'_1: Restaurant (10); American restaurant (7); Bakery (5)) because patrons in your preference group (Cluster C_16) prioritize food and taste, customer service, price and value, and this venue group is recognized for Delivery (75); Lunch (67); Dinner (65); Solo dining (48)."
+  },
+  {
+    "user_id": "1.0567436326625814e+20",
+    "user_cluster": 16,
+    "recommended_business_id": "0x89b7b731402fe095:0x4168af016d076bad",
+    "recommended_business_name": "Ronald Reagan Washington National Airport",
+    "business_cluster_rev": 5,
+    "proposed_score": 0.7632546405187794,
+    "cited_aspects": [
+      "Customer service"
+    ],
+    "verified_venue_aspects": [
+      "Cleanliness and atmosphere",
+      "Communication",
+      "Convenience and access",
+      "Customer service",
+      "Food and taste",
+      "Price and value",
+      "Product or service quality",
+      "Selection and availability",
+      "Staff knowledge",
+      "Wait time and speed"
+    ],
+    "explanation": "Recommended Ronald Reagan Washington National Airport (Cluster B'_5: Park (3); Corporate office (3); Escape room center (2)) because patrons in your preference group (Cluster C_16) prioritize customer service, and this venue group is recognized for Wheelchair-accessible entrance (27); Wheelchair accessible entrance (20); Good for kids (17); Restaurant (4)."
+  }
+]

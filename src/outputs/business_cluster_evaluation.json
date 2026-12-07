@@ -1,0 +1,34 @@
+{
+  "min_cluster_size": 15,
+  "min_samples": 15,
+  "clusters_found": 20,
+  "noise_ratio": 0.14215686274509803,
+  "mean_cluster_persistence": 0.2171984165906906,
+  "membership_probabilities": {
+    "mean_all_customers": 0.7589475512504578,
+    "mean_clustered_customers": 0.8847159743309021,
+    "median_all_customers": 1.0,
+    "quantiles_all_customers": {
+      "0.25": 0.612853467464447,
+      "0.5": 1.0,
+      "0.75": 1.0,
+      "0.9": 1.0
+    }
+  },
+  "cluster_size_distribution": {
+    "min": 19,
+    "median": 43.0,
+    "mean": 52.5,
+    "max": 233
+  },
+  "mean_semantic_coherence": 0.9594659547578721,
+  "semantic_coherence_definition": "Mean cosine similarity of each clustered business vector to its normalized centroid, calculated in the original 64D space.",
+  "distance_metric": "euclidean on UMAP-reduced vectors",
+  "businesses_clustered": 1224,
+  "noise_business_count": 174,
+  "input_embedding_dimension": 64,
+  "umap_clustering_dimension": 10,
+  "umap_n_neighbors": 15,
+  "umap_backend": "cuda",
+  "hdbscan_backend": "cuda"
+}
